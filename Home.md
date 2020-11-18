@@ -20,7 +20,7 @@ It is also possible to use multi-line comments to give more information: <br>
 Note that the todo begins when the first 'todo' was found and ends with the last comment line. The title always stays in the same line as the 'todo'. <br>
 Another optional option is to give a date in the format YYYY-MM-DD in square bracket ('[YYYY-MM-DD]'). This date also has to be placed in the same line as the 'todo' to be recognized as such. The following comment tells the program, that the todo was written on the specific date: <br>
 ![](https://i.imgur.com/wTFUUP2.png) <br>
-IT is also possible to give a todo a specific priority so that it will be displayed with a different color in the program. To give a todo a priority you have to place the specific priority into normal brackets ('(<priority>)') in the first line. Possible priorities are: low, medium, high, and critical (not case sensitive). The following comment describes a todo with a medium priority: <br>
+It is also possible to give a todo a specific priority so that it will be displayed with a different color in the program. To give a todo a priority you have to place the specific priority into normal brackets ('(<priority>)') in the first line. Possible priorities are: low, medium, high, and critical (not case sensitive). The following comment describes a todo with a medium priority: <br>
 ![](https://i.imgur.com/LW2d2EN.png) <br>
 ## Examples
 `// TODO: cleanup this function!` will produce: <br>
