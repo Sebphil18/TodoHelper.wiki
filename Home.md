@@ -12,7 +12,8 @@ With that the program can be executed with the following arguments:
 * ![](https://i.imgur.com/vmMaZNw.png)
 * On the opened explorer window choose the directory or file you want to query. After such a directory/file was chosen all todos, which were recognized, will show up in a list where each node can be expanded to show additional information.
 ## Writing TODOs for this program
-For a comment to be recognized as a TODO it has to contain at least one 'todo' (not case sensitive). A simple todo could follow one of these patterns: ![](https://i.imgur.com/3bMARsQ.png)
+For a comment to be recognized as a TODO it has to contain at least one 'todo' (not case sensitive). A simple todo could follow one of these patterns: <be>
+![](https://i.imgur.com/3bMARsQ.png)
 <br>
 It is also possible to use multi-line comments to give more information: <br>
 ![](https://i.imgur.com/uEM4ZbO.png) <br>
